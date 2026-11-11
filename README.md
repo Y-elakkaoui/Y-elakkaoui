@@ -55,7 +55,7 @@ IT-Supporter mit Praxis im 1st-Level-Support und einem Diplom in digitaler Infra
 
 ## 📜 Zertifikate
 
-- [Google IT Support Professional Certificate](https://www.coursera.org/account/accomplishments/specialization/ZPKE63E71WF7), Coursera (11/2026)
+- [Google IT Support Professional Certificate](https://coursera.org/verify/professional-cert/ZPKE63E71WF7), Coursera (11/2026)
 - Claude Code in action, Claude Academy (11/2026)
 - Google Cybersecurity Professional Certificate, Coursera (10/2026)
 - telc Deutsch B2 (10/2026)
