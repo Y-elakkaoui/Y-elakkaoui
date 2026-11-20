@@ -17,6 +17,7 @@ IT-Supporter mit Praxis im 1st-Level-Support und einem Diplom in digitaler Infra
 | [pfsense-virtual-security-lab](https://github.com/Y-elakkaoui/pfsense-virtual-security-lab) | Firewall-Lab mit pfSense, Ubuntu und Kali in VMware |
 | [network-scanner-lab](https://github.com/Y-elakkaoui/network-scanner-lab) | Scan, Härtung und Re-Scan eines Ubuntu-Webservers |
 | [home-soc-lab](https://github.com/Y-elakkaoui/home-soc-lab) | SOC-Lab mit Wazuh: simulierter SSH-Angriff, sechs eigene Erkennungsregeln nach MITRE ATT&CK, Incident-Report |
+| [windows-server-ad-lab](https://github.com/Y-elakkaoui/windows-server-ad-lab) | Windows-Firmennetz mit Active Directory, DNS, DHCP, Gruppenrichtlinien, NTFS-Freigaben und Sicherung, 40 Tests |
 
 ---
 
