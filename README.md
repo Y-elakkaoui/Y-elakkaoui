@@ -13,6 +13,7 @@ IT-Supporter mit Praxis im 1st-Level-Support und einem Diplom in digitaler Infra
 
 | Lab | Inhalt |
 | :--- | :--- |
+| [it-betrieb-monitoring-backup](https://github.com/Y-elakkaoui/it-betrieb-monitoring-backup) | Linux-Server mit Checkmk überwacht (E-Mail-Alarme) und mit restic nach der 3-2-1-Regel gesichert, append-only-Kopie außer Haus, Abnahmetest mit 27 Prüfungen |
 | [Enterprise-MultiSite-VLAN-OSPF](https://github.com/Y-elakkaoui/Enterprise-MultiSite-VLAN-OSPF) | Standortnetz in GNS3 mit VLANs, Router-on-a-Stick und OSPF |
 | [pfsense-virtual-security-lab](https://github.com/Y-elakkaoui/pfsense-virtual-security-lab) | Firewall-Lab mit pfSense, Ubuntu und Kali in VMware |
 | [network-scanner-lab](https://github.com/Y-elakkaoui/network-scanner-lab) | Scan, Härtung und Re-Scan eines Ubuntu-Webservers |
@@ -28,6 +29,7 @@ IT-Supporter mit Praxis im 1st-Level-Support und einem Diplom in digitaler Infra
 - **Sicherheit:** VPN, Firewalls, IDS/IPS, pfSense, UFW, Nmap, Nikto, Gobuster, Wazuh (SIEM), MITRE ATT&CK
 - **IT-Service-Management:** ServiceNow, Incident Management (ITIL), 1st-Level-Support, Remote-Support
 - **Virtualisierung:** VMware Workstation, VirtualBox, GNS3, Docker
+- **Monitoring und Datensicherung:** Checkmk, restic, Windows Server-Sicherung
 - **Automatisierung und KI:** Python, Bash, Claude, Claude Code, ChatGPT
 
 ---
