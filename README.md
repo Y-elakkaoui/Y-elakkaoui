@@ -76,6 +76,30 @@ IT-Supporter mit Praxis im 1st-Level-Support und einem Diplom in digitaler Infra
 
 ---
 
+## 🇬🇧 In English
+
+<details>
+<summary>Short profile in English</summary>
+
+I am applying for a German IT apprenticeship as an **IT specialist for system integration** (Fachinformatiker für Systemintegration), starting 2027, and I am happy to relocate to Germany.
+
+- **Experience:** IT technical support agent at DXC Technology (ServiceNow, 1st-level support for German-speaking customers), IT security internship (VPN, firewall, IDS/IPS, SNMP monitoring)
+- **Education:** Technician diploma in digital infrastructure, cybersecurity option (OFPPT), further training in cybersecurity and data protection (ENSI Rabat)
+- **Languages:** German B2 (telc), English C1 (EF SET), French, Arabic (native)
+
+| Lab | What it proves |
+| :--- | :--- |
+| [it-betrieb-monitoring-backup](https://github.com/Y-elakkaoui/it-betrieb-monitoring-backup) | Linux servers monitored with Checkmk (email alerts), restic backups following the 3-2-1 rule, 27 automated tests including a real restore |
+| [windows-server-ad-lab](https://github.com/Y-elakkaoui/windows-server-ad-lab) | Active Directory, DNS, DHCP, GPOs, NTFS shares and backup on Windows Server 2025, 40 automated tests |
+| [home-soc-lab](https://github.com/Y-elakkaoui/home-soc-lab) | Wazuh SIEM detecting a simulated SSH attack chain with six custom rules mapped to MITRE ATT&CK |
+| [Enterprise-MultiSite-VLAN-OSPF](https://github.com/Y-elakkaoui/Enterprise-MultiSite-VLAN-OSPF) | Two-site network with VLANs, router-on-a-stick and OSPF in GNS3 |
+| [pfsense-virtual-security-lab](https://github.com/Y-elakkaoui/pfsense-virtual-security-lab) | pfSense firewall rules, and why segmentation decides what a firewall can block |
+| [network-scanner-lab](https://github.com/Y-elakkaoui/network-scanner-lab) | Scan, harden and re-scan an Apache web server |
+
+</details>
+
+---
+
 ## 📫 Kontakt
 
 - 📧 younesselakkaouics@gmail.com
