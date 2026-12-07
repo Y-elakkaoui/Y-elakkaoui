@@ -78,7 +78,7 @@ IT-Supporter mit Praxis im 1st-Level-Service-Desk bei DXC Technology und einem D
 - **Französisch:** Gute Kenntnisse
 - **Arabisch:** Muttersprache
 
-🚗 Führerschein Klasse B
+🚗 Führerscheinklassen A, B und CE
 
 ---
 
