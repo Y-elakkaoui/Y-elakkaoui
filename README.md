@@ -1,8 +1,10 @@
 # 👋 Hallo, ich bin Younesse El Akkaoui
 
-🎯 **Bewerber für eine Ausbildung als Fachinformatiker für Systemintegration**
+🖥️ **IT-Support · Systemadministration · Netzwerke · IT-Sicherheit**
 
-IT-Supporter mit Praxis im 1st-Level-Support und einem Diplom in digitaler Infrastruktur, Option Cybersicherheit. Ich möchte IT-Systeme sicher integrieren, zuverlässig betreiben und Störungen frühzeitig erkennen. Für die Ausbildung ziehe ich gerne nach Deutschland.
+IT-Supporter mit Praxis im 1st-Level-Service-Desk bei DXC Technology und einem Diplom als Fachtechniker für Digitale Infrastruktur, Option Cybersicherheit. Ich betreue Anwender strukturiert und freundlich, administriere Windows- und Linux-Systeme und sichere Netzwerke ab. Meine Labs unten zeigen, wie ich arbeite: aufbauen, dokumentieren, automatisiert testen.
+
+📌 **Offen für neue Aufgaben in IT-Support, Systemadministration und IT-Sicherheit in Deutschland, Österreich und der Schweiz, Umzug ab 2027.**
 
 🌐 **Portfolio:** [y-elakkaoui.github.io](https://y-elakkaoui.github.io)  
 📍 Salé, Marokko
@@ -74,6 +76,8 @@ IT-Supporter mit Praxis im 1st-Level-Support und einem Diplom in digitaler Infra
 - **Französisch:** Gute Kenntnisse
 - **Arabisch:** Muttersprache
 
+🚗 Führerschein Klasse B
+
 ---
 
 ## 🇬🇧 In English
@@ -81,7 +85,7 @@ IT-Supporter mit Praxis im 1st-Level-Support und einem Diplom in digitaler Infra
 <details>
 <summary>Short profile in English</summary>
 
-I am applying for a German IT apprenticeship as an **IT specialist for system integration** (Fachinformatiker für Systemintegration), starting 2027, and I am happy to relocate to Germany.
+IT support specialist with hands-on 1st-level service desk experience and a technician diploma in digital infrastructure (cybersecurity option). **Open to new opportunities in IT support, system administration and IT security in Germany, Austria and Switzerland, relocating in 2027.**
 
 - **Experience:** IT technical support agent at DXC Technology (ServiceNow, 1st-level support for German-speaking customers), IT security internship (VPN, firewall, IDS/IPS, SNMP monitoring)
 - **Education:** Technician diploma in digital infrastructure, cybersecurity option (OFPPT), further training in cybersecurity and data protection (ENSI Rabat)
