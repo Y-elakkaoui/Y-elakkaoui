@@ -6,6 +6,8 @@ IT-Supporter mit Praxis im 1st-Level-Service-Desk bei DXC Technology und einem D
 
 📌 **Offen für neue Aufgaben in IT-Support, Systemadministration und IT-Sicherheit in Deutschland, Österreich und der Schweiz, Umzug ab 2027.**
 
+🛠️ **IT-Hilfe bei Störungen:** Ich unterstütze Privatpersonen und kleine Unternehmen per Fernwartung bei Problemen mit Windows, WLAN, E-Mail und Microsoft 365. Kurze E-Mail genügt.
+
 🌐 **Portfolio:** [y-elakkaoui.github.io](https://y-elakkaoui.github.io)  
 📍 Salé, Marokko
 
