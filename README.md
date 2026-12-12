@@ -4,9 +4,7 @@
 
 IT-Supporter mit Praxis im 1st-Level-Service-Desk bei DXC Technology und einem Diplom als Fachtechniker für Digitale Infrastruktur, Option Cybersicherheit. Ich betreue Anwender strukturiert und freundlich, administriere Windows- und Linux-Systeme und sichere Netzwerke ab. Meine Labs unten zeigen, wie ich arbeite: aufbauen, dokumentieren, automatisiert testen.
 
-📌 **Offen für neue Aufgaben in IT-Support, Systemadministration und IT-Sicherheit in Deutschland, Österreich und der Schweiz, Umzug ab 2027.**
-
-🛠️ **IT-Hilfe bei Störungen:** Ich unterstütze Privatpersonen und kleine Unternehmen per Fernwartung bei Problemen mit Windows, WLAN, E-Mail und Microsoft 365. Kurze E-Mail genügt.
+🛠️ **IT-Hilfe bei Störungen:** Ich unterstütze Privatpersonen und kleine Unternehmen per Fernwartung bei Hardware- und Software-Problemen, zum Beispiel mit PC oder Laptop, Windows, WLAN, E-Mail und Microsoft 365. Kurze E-Mail genügt.
 
 🌐 **Portfolio:** [y-elakkaoui.github.io](https://y-elakkaoui.github.io)  
 📍 Salé, Marokko
@@ -87,7 +85,7 @@ IT-Supporter mit Praxis im 1st-Level-Service-Desk bei DXC Technology und einem D
 <details>
 <summary>Short profile in English</summary>
 
-IT support specialist with hands-on 1st-level service desk experience and a technician diploma in digital infrastructure (cybersecurity option). **Open to new opportunities in IT support, system administration and IT security in Germany, Austria and Switzerland, relocating in 2027.**
+IT support specialist with hands-on 1st-level service desk experience and a technician diploma in digital infrastructure (cybersecurity option). I offer remote IT troubleshooting for hardware and software problems to private individuals and small businesses.
 
 - **Experience:** IT technical support agent at DXC Technology (ServiceNow, 1st-level support for German-speaking customers), IT security internship (VPN, firewall, IDS/IPS, SNMP monitoring)
 - **Education:** Technician diploma in digital infrastructure, cybersecurity option (OFPPT), further training in cybersecurity and data protection (ENSI Rabat)
