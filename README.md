@@ -15,6 +15,7 @@ IT-Supporter mit Praxis im 1st-Level-Service-Desk bei DXC Technology und einem D
 
 | Lab | Inhalt |
 | :--- | :--- |
+| [helpdesk-runbook](https://github.com/Y-elakkaoui/helpdesk-runbook) | Zehn häufige Support-Störungen mit Fragen, Schritten, PowerShell-Skripten und Ticket-Vorlage, Skripte automatisch getestet |
 | [it-betrieb-monitoring-backup](https://github.com/Y-elakkaoui/it-betrieb-monitoring-backup) | Linux-Server mit Checkmk überwacht (E-Mail-Alarme) und mit restic nach der 3-2-1-Regel gesichert, append-only-Kopie außer Haus, Abnahmetest mit 27 Prüfungen |
 | [Enterprise-MultiSite-VLAN-OSPF](https://github.com/Y-elakkaoui/Enterprise-MultiSite-VLAN-OSPF) | Standortnetz in GNS3 mit VLANs, Router-on-a-Stick und OSPF |
 | [pfsense-virtual-security-lab](https://github.com/Y-elakkaoui/pfsense-virtual-security-lab) | Firewall-Lab mit pfSense, Ubuntu und Kali in VMware |
@@ -93,6 +94,7 @@ IT support specialist with hands-on 1st-level service desk experience and a tech
 
 | Lab | What it proves |
 | :--- | :--- |
+| [helpdesk-runbook](https://github.com/Y-elakkaoui/helpdesk-runbook) | Ten common help-desk problems with triage questions, steps, small PowerShell scripts and a ticket template (text in German) |
 | [it-betrieb-monitoring-backup](https://github.com/Y-elakkaoui/it-betrieb-monitoring-backup) | Linux servers monitored with Checkmk (email alerts), restic backups following the 3-2-1 rule, 27 automated tests including a real restore |
 | [windows-server-ad-lab](https://github.com/Y-elakkaoui/windows-server-ad-lab) | Active Directory, DNS, DHCP, GPOs, NTFS shares and backup on Windows Server 2025, 40 automated tests |
 | [home-soc-lab](https://github.com/Y-elakkaoui/home-soc-lab) | Wazuh SIEM detecting a simulated SSH attack chain with six custom rules mapped to MITRE ATT&CK |
