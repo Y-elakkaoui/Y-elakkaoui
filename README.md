@@ -6,6 +6,8 @@ IT-Supporter mit Praxis im 1st-Level-Service-Desk bei DXC Technology und einem D
 
 🛠️ **IT-Hilfe bei Störungen:** Ich unterstütze Privatpersonen und kleine Unternehmen per Fernwartung bei Hardware- und Software-Problemen, zum Beispiel mit PC oder Laptop, Windows, WLAN, E-Mail und Microsoft 365. Kurze E-Mail genügt.
 
+🎯 **Ich suche:** eine Ausbildung zum Fachinformatiker für Systemintegration ab 2027 (oder einen IT-Einstieg), Umzug nach Deutschland möglich.
+
 🌐 **Portfolio:** [y-elakkaoui.github.io](https://y-elakkaoui.github.io)  
 📍 Salé, Marokko
 
