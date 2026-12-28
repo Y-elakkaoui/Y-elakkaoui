@@ -94,7 +94,7 @@ IT support specialist with hands-on 1st-level service desk experience and a tech
 
 | Lab | What it proves |
 | :--- | :--- |
-| [helpdesk-runbook](https://github.com/Y-elakkaoui/helpdesk-runbook) | Ten common help-desk problems with triage questions, steps, small PowerShell scripts and a ticket template (text in German) |
+| [helpdesk-runbook](https://github.com/Y-elakkaoui/helpdesk-runbook) | Ten common help-desk problems with triage questions, steps, small PowerShell scripts and a ticket template |
 | [it-betrieb-monitoring-backup](https://github.com/Y-elakkaoui/it-betrieb-monitoring-backup) | Linux servers monitored with Checkmk (email alerts), restic backups following the 3-2-1 rule, 27 automated tests including a real restore |
 | [windows-server-ad-lab](https://github.com/Y-elakkaoui/windows-server-ad-lab) | Active Directory, DNS, DHCP, GPOs, NTFS shares and backup on Windows Server 2025, 40 automated tests |
 | [home-soc-lab](https://github.com/Y-elakkaoui/home-soc-lab) | Wazuh SIEM detecting a simulated SSH attack chain with six custom rules mapped to MITRE ATT&CK |
